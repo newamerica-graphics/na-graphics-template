@@ -1,0 +1,1 @@
+import{a as o,f as e}from"../chunks/Cnw_eRE5.js";import"../chunks/BdcI8Wnc.js";var n=e('<main class="svelte-1uha8ag"><p>Replace this with your interactive content.</p></main>');function r(a){var t=n();o(a,t)}export{r as component};
